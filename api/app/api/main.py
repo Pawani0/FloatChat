@@ -63,6 +63,8 @@ async def health():
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     print("=" * 60)
     print("Starting FloatChat ChatBot API Server")
     print("API Documentation: http://localhost:8000/docs")

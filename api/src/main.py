@@ -410,6 +410,8 @@ def search_interface():
 if __name__ == "__main__":
     import sys
 
+import utils.transport
+import utils.session
     if len(sys.argv) > 1 and sys.argv[1] == "search":
         search_interface()
     else:
